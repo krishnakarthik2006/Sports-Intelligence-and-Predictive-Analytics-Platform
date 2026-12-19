@@ -1,4 +1,4 @@
-# 🏆 Sports Performance Analytics & Visualization
+# 🏆 Sports Intelligence and Predictive Analytics Platform
 
 > **Data Analytics and Visualization (DAV) Project**
 > A sports analytics web application covering Cricket, Football, Tennis, and
@@ -35,7 +35,8 @@ The following row counts were measured from the CSV snapshots currently in
 `data/real/`. The repository does not include per-file download manifests, so
 the configured Kaggle slugs below are leads, not verified provenance for each
 local file. Retrieval dates and dataset licenses were not recorded; check the
-upstream dataset pages before redistribution.
+upstream dataset pages for their terms. The repository MIT license applies to
+project code and does not replace separate terms that may apply to source data.
 
 | File | Configured/known source | Local records | Pipeline use |
 |---|---|---:|---|
