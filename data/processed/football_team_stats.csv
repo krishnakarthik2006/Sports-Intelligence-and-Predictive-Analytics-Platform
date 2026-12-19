@@ -1,0 +1,21 @@
+team,competition,matches,wins,draws,losses,win_pct,goals_for,goals_against,goal_diff,goals_per_match,clean_sheets,points
+Man City,Premier League,38,27,5,6,71.05,83,32,51,2.18,19,86
+Man United,Premier League,38,21,11,6,55.26,73,44,29,1.92,13,74
+Liverpool,Premier League,38,20,9,9,52.63,68,42,26,1.79,12,69
+Chelsea,Premier League,38,19,10,9,50.0,58,36,22,1.53,18,67
+Leicester,Premier League,38,20,6,12,52.63,68,50,18,1.79,11,66
+West Ham,Premier League,38,19,8,11,50.0,62,47,15,1.63,11,65
+Tottenham,Premier League,38,18,8,12,47.37,68,45,23,1.79,12,62
+Arsenal,Premier League,38,18,7,13,47.37,55,39,16,1.45,12,61
+Leeds,Premier League,38,18,5,15,47.37,62,54,8,1.63,12,59
+Everton,Premier League,38,17,8,13,44.74,47,48,-1,1.24,12,59
+Aston Villa,Premier League,38,16,7,15,42.11,55,46,9,1.45,15,55
+Wolves,Premier League,38,12,9,17,31.58,36,52,-16,0.95,10,45
+Newcastle,Premier League,38,12,9,17,31.58,46,62,-16,1.21,7,45
+Crystal Palace,Premier League,38,12,8,18,31.58,41,66,-25,1.08,8,44
+Southampton,Premier League,38,12,7,19,31.58,47,68,-21,1.24,9,43
+Brighton,Premier League,38,9,14,15,23.68,40,46,-6,1.05,12,41
+Burnley,Premier League,38,10,9,19,26.32,33,55,-22,0.87,11,39
+Fulham,Premier League,38,5,13,20,13.16,27,53,-26,0.71,9,28
+West Brom,Premier League,38,5,11,22,13.16,35,76,-41,0.92,6,26
+Sheffield United,Premier League,38,7,2,29,18.42,20,63,-43,0.53,5,23

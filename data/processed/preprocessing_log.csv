@@ -1,0 +1,20 @@
+dataset,step,description,records_before,records_after,records_removed
+ipl_matches,Load,Read matches.csv,1095.0,1095.0,0.0
+ipl_matches,Type Correction,"Parsed date, extracted season year, cast numerics",,,
+ipl_matches,Missing Values,Dropped rows missing team/date/venue; filled city/winner/method,1095.0,1095.0,0.0
+ipl_matches,Duplicates,Removed duplicate match_ids,1095.0,1095.0,0.0
+ipl_matches,Standardise Names,"Unified historical franchise name changes (DDvsDC, KXIPvsPBKS, DvsSH)",,,
+ipl_matches,Feature Engineering,Added year/month/format/tournament/toss_flags/batting_first/win_type,,,
+ipl_deliveries,Load,Read deliveries.csv,260920.0,260920.0,0.0
+ipl_deliveries,Type Correction,Cast all numeric columns,,,
+ipl_deliveries,Missing Values,Dropped rows missing match/batter/bowler; filled extra fields,260920.0,260920.0,0.0
+ipl_deliveries,Feature Engineering,Added is_four/six/wide/noball/dot_ball flags,,,
+player_stats,Aggregation,"Built per-match stats from 260,920 deliveries -> 16,515 rows",,,
+odi_data,Load (subprocess),"Read 584 ODI matches + 10,637 player rows from subprocess output",584.0,584.0,0.0
+cricket_combined,Concat,"IPL (1,095) + ODI (584) matches",1679.0,1679.0,0.0
+player_stats,Concat,"IPL (16,515) + ODI (10,637) player stats",27152.0,27152.0,0.0
+epl_matches,Load,Read 2020-2021.csv,380.0,380.0,0.0
+epl_matches,Type Correction,"Parsed Date, cast all numeric cols",,,
+epl_matches,Column Selection,"Kept 21 core cols, dropped betting/odds cols",,,
+epl_matches,Missing Values,Dropped rows missing team/goals/result,380.0,380.0,0.0
+epl_matches,Feature Engineering,Added result/winner/win_flags/goal_diff/cards/high_scoring/possession/clean_sheets/venue,,,

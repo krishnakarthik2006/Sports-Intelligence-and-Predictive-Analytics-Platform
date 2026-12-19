@@ -1,0 +1,80 @@
+player,country,tour,tournament,appearances,titles,finals,semis,matches_won,win_rate
+Alexander Zverev,Germany,ATP,Australian Open,4,1,1,1,8,38.095
+Alexander Zverev,Germany,ATP,French Open,7,1,1,1,12,45.57857142857143
+Alexander Zverev,Germany,ATP,US Open,7,2,2,2,17,55.44142857142857
+Alexander Zverev,Germany,ATP,Wimbledon,6,1,1,2,17,52.61833333333333
+Andy Murray,Great Britain,ATP,Australian Open,11,1,1,2,23,46.125454545454545
+Andy Murray,Great Britain,ATP,French Open,14,2,2,2,24,39.387857142857136
+Andy Murray,Great Britain,ATP,US Open,7,1,1,1,11,30.815714285714282
+Andy Murray,Great Britain,ATP,Wimbledon,12,1,1,2,25,47.142500000000005
+Angelique Kerber,Germany,WTA,Australian Open,9,0,0,0,12,32.593333333333334
+Angelique Kerber,Germany,WTA,French Open,9,0,0,0,9,29.630000000000003
+Angelique Kerber,Germany,WTA,US Open,8,0,0,0,3,14.58375
+Angelique Kerber,Germany,WTA,Wimbledon,12,1,1,1,16,26.309166666666666
+Aryna Sabalenka,Belarus,WTA,Australian Open,3,0,0,0,2,33.333333333333336
+Aryna Sabalenka,Belarus,WTA,French Open,2,0,0,0,4,40.0
+Aryna Sabalenka,Belarus,WTA,US Open,4,0,0,0,2,25.0
+Aryna Sabalenka,Belarus,WTA,Wimbledon,4,1,1,2,11,42.26
+Ashleigh Barty,Australia,WTA,Australian Open,7,4,4,4,26,63.262857142857136
+Ashleigh Barty,Australia,WTA,French Open,6,1,1,1,8,25.396666666666665
+Ashleigh Barty,Australia,WTA,US Open,6,2,2,2,12,28.569999999999997
+Ashleigh Barty,Australia,WTA,Wimbledon,4,0,0,0,6,36.667500000000004
+Carlos Alcaraz,Spain,ATP,Australian Open,1,0,0,0,0,0.0
+Carlos Alcaraz,Spain,ATP,French Open,2,0,0,1,5,41.665
+Carlos Alcaraz,Spain,ATP,Wimbledon,2,0,0,0,1,25.0
+Caroline Wozniacki,Denmark,WTA,Australian Open,8,0,0,0,9,37.5
+Caroline Wozniacki,Denmark,WTA,French Open,7,2,2,2,16,42.34571428571428
+Caroline Wozniacki,Denmark,WTA,US Open,5,0,0,0,4,25.0
+Caroline Wozniacki,Denmark,WTA,Wimbledon,10,1,1,1,11,26.070999999999998
+Coco Gauff,USA,WTA,Australian Open,2,0,0,0,1,25.0
+Coco Gauff,USA,WTA,French Open,3,0,0,0,6,63.89000000000001
+Coco Gauff,USA,WTA,US Open,3,2,2,3,17,84.91666666666667
+Coco Gauff,USA,WTA,Wimbledon,4,0,0,0,6,47.917500000000004
+Daniil Medvedev,Russia,ATP,Australian Open,5,0,0,1,6,26.665999999999997
+Daniil Medvedev,Russia,ATP,French Open,4,1,1,1,16,78.095
+Daniil Medvedev,Russia,ATP,US Open,5,0,0,0,5,26.0
+Daniil Medvedev,Russia,ATP,Wimbledon,7,2,2,2,14,38.77428571428571
+Iga Swiatek,Poland,WTA,Australian Open,1,1,1,1,6,85.71
+Iga Swiatek,Poland,WTA,French Open,4,1,1,1,13,60.177499999999995
+Iga Swiatek,Poland,WTA,US Open,2,0,0,0,3,37.5
+Iga Swiatek,Poland,WTA,Wimbledon,3,0,0,0,3,38.89
+Jannik Sinner,Italy,ATP,Australian Open,3,0,0,0,8,71.11333333333333
+Jannik Sinner,Italy,ATP,French Open,2,1,1,1,7,67.85499999999999
+Jannik Sinner,Italy,ATP,US Open,4,0,0,1,9,54.167500000000004
+Jannik Sinner,Italy,ATP,Wimbledon,2,1,1,1,7,67.85499999999999
+Naomi Osaka,Japan,WTA,Australian Open,2,0,0,0,2,50.0
+Naomi Osaka,Japan,WTA,French Open,4,1,1,1,11,53.927499999999995
+Naomi Osaka,Japan,WTA,US Open,4,0,0,0,8,51.25
+Naomi Osaka,Japan,WTA,Wimbledon,5,1,1,1,10,50.476
+Novak Djokovic,Serbia,ATP,Australian Open,10,3,3,6,37,64.046
+Novak Djokovic,Serbia,ATP,French Open,10,2,2,3,30,60.141999999999996
+Novak Djokovic,Serbia,ATP,US Open,10,0,0,0,17,46.0
+Novak Djokovic,Serbia,ATP,Wimbledon,11,5,5,6,37,55.625454545454545
+Rafael Nadal,Spain,ATP,Australian Open,9,0,0,0,15,49.63
+Rafael Nadal,Spain,ATP,French Open,10,6,6,8,46,68.092
+Rafael Nadal,Spain,ATP,US Open,11,4,4,5,33,53.894545454545444
+Rafael Nadal,Spain,ATP,Wimbledon,11,2,2,2,21,42.85636363636363
+Roger Federer,Switzerland,ATP,Australian Open,7,1,1,1,14,49.15
+Roger Federer,Switzerland,ATP,French Open,8,2,2,2,19,51.63625
+Roger Federer,Switzerland,ATP,US Open,9,1,1,2,25,57.85666666666667
+Roger Federer,Switzerland,ATP,Wimbledon,7,1,1,1,15,43.91142857142857
+Serena Williams,USA,WTA,Australian Open,9,3,3,3,31,62.08888888888888
+Serena Williams,USA,WTA,French Open,12,4,4,4,34,51.90416666666667
+Serena Williams,USA,WTA,US Open,9,3,3,3,29,59.3111111111111
+Serena Williams,USA,WTA,Wimbledon,8,3,3,4,24,48.8075
+Simona Halep,Romania,WTA,Australian Open,10,2,2,2,20,42.976
+Simona Halep,Romania,WTA,French Open,10,1,1,1,18,41.238
+Simona Halep,Romania,WTA,US Open,9,3,3,3,25,55.42222222222222
+Simona Halep,Romania,WTA,Wimbledon,8,0,0,0,12,35.625
+Stan Wawrinka,Switzerland,ATP,Australian Open,6,1,1,1,9,33.73
+Stan Wawrinka,Switzerland,ATP,French Open,9,1,1,1,16,44.33888888888889
+Stan Wawrinka,Switzerland,ATP,US Open,9,0,0,0,11,37.037777777777784
+Stan Wawrinka,Switzerland,ATP,Wimbledon,4,0,0,0,5,45.835
+Stefanos Tsitsipas,Greece,ATP,Australian Open,5,0,0,0,4,16.0
+Stefanos Tsitsipas,Greece,ATP,French Open,5,1,1,3,19,65.474
+Stefanos Tsitsipas,Greece,ATP,US Open,5,0,0,0,6,30.0
+Stefanos Tsitsipas,Greece,ATP,Wimbledon,5,0,0,0,4,25.0
+Victoria Azarenka,Belarus,WTA,Australian Open,8,1,1,1,10,26.338749999999997
+Victoria Azarenka,Belarus,WTA,French Open,7,0,0,1,9,35.714285714285715
+Victoria Azarenka,Belarus,WTA,US Open,11,0,0,1,14,35.60636363636364
+Victoria Azarenka,Belarus,WTA,Wimbledon,11,3,3,4,28,43.83

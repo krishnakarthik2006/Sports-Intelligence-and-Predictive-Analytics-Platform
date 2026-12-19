@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local-only duplicate datasets and run logs
+/analytics/
+/check_stderr.txt
+/check_stdout.txt
+/data_check.txt
+/model_check.txt
+/pipeline_output.txt
+
+# Local modernization extension hooks can contain machine-specific paths
+/.github/modernize/.runtime/
+
+# Local credentials and environment configuration
+.env
+.env.*
+!.env.example

@@ -1,0 +1,255 @@
+team,year,matches,wins,losses,win_pct
+Afghanistan,2019,19,3,16,15.79
+Afghanistan,2021,3,3,0,100.0
+Afghanistan,2022,12,9,3,75.0
+Afghanistan,2023,11,2,9,18.18
+Australia,2018,3,1,2,33.33
+Australia,2019,23,16,7,69.57
+Australia,2020,13,6,7,46.15
+Australia,2021,3,2,1,66.67
+Australia,2022,17,10,7,58.82
+Australia,2023,10,4,6,40.0
+Bangladesh,2018,8,6,2,75.0
+Bangladesh,2019,18,7,11,38.89
+Bangladesh,2020,3,3,0,100.0
+Bangladesh,2021,12,8,4,66.67
+Bangladesh,2022,15,10,5,66.67
+Bangladesh,2023,17,10,7,58.82
+Canada,2023,4,2,2,50.0
+Chennai Super Kings,2008,16,9,7,56.25
+Chennai Super Kings,2009,14,8,6,57.14
+Chennai Super Kings,2010,16,9,7,56.25
+Chennai Super Kings,2011,16,11,5,68.75
+Chennai Super Kings,2012,18,10,8,55.56
+Chennai Super Kings,2013,18,12,6,66.67
+Chennai Super Kings,2014,16,10,6,62.5
+Chennai Super Kings,2015,17,10,7,58.82
+Chennai Super Kings,2018,16,11,5,68.75
+Chennai Super Kings,2019,17,10,7,58.82
+Chennai Super Kings,2020,14,6,8,42.86
+Chennai Super Kings,2021,16,11,5,68.75
+Chennai Super Kings,2022,14,4,10,28.57
+Chennai Super Kings,2023,16,10,6,62.5
+Chennai Super Kings,2024,14,7,7,50.0
+Delhi Capitals,2008,14,7,7,50.0
+Delhi Capitals,2009,15,10,5,66.67
+Delhi Capitals,2010,14,7,7,50.0
+Delhi Capitals,2011,14,4,10,28.57
+Delhi Capitals,2012,18,11,7,61.11
+Delhi Capitals,2013,16,3,13,18.75
+Delhi Capitals,2014,14,2,12,14.29
+Delhi Capitals,2015,14,5,9,35.71
+Delhi Capitals,2016,14,7,7,50.0
+Delhi Capitals,2017,14,6,8,42.86
+Delhi Capitals,2018,14,5,9,35.71
+Delhi Capitals,2019,16,10,6,62.5
+Delhi Capitals,2020,17,9,8,52.94
+Delhi Capitals,2021,16,10,6,62.5
+Delhi Capitals,2022,14,7,7,50.0
+Delhi Capitals,2023,14,5,9,35.71
+Delhi Capitals,2024,14,7,7,50.0
+England,2018,4,2,2,50.0
+England,2019,20,15,5,75.0
+England,2020,8,4,4,50.0
+England,2021,8,6,2,75.0
+England,2022,11,5,6,45.45
+England,2023,11,7,4,63.64
+Gujarat Lions,2016,16,9,7,56.25
+Gujarat Lions,2017,14,4,10,28.57
+Gujarat Titans,2022,16,12,4,75.0
+Gujarat Titans,2023,17,11,6,64.71
+Gujarat Titans,2024,12,5,7,41.67
+India,2018,6,4,2,66.67
+India,2019,27,18,9,66.67
+India,2020,9,3,6,33.33
+India,2021,6,4,2,66.67
+India,2022,23,15,8,65.22
+India,2023,19,14,5,73.68
+Ireland,2019,13,6,7,46.15
+Ireland,2020,6,2,4,33.33
+Ireland,2021,12,3,9,25.0
+Ireland,2022,6,1,5,16.67
+Ireland,2023,14,5,9,35.71
+Jersey,2023,4,1,3,25.0
+Kochi Tuskers Kerala,2011,14,6,8,42.86
+Kolkata Knight Riders,2008,13,6,7,46.15
+Kolkata Knight Riders,2009,13,3,10,23.08
+Kolkata Knight Riders,2010,14,7,7,50.0
+Kolkata Knight Riders,2011,15,8,7,53.33
+Kolkata Knight Riders,2012,17,12,5,70.59
+Kolkata Knight Riders,2013,16,6,10,37.5
+Kolkata Knight Riders,2014,16,11,5,68.75
+Kolkata Knight Riders,2015,13,7,6,53.85
+Kolkata Knight Riders,2016,15,8,7,53.33
+Kolkata Knight Riders,2017,16,9,7,56.25
+Kolkata Knight Riders,2018,16,9,7,56.25
+Kolkata Knight Riders,2019,14,6,8,42.86
+Kolkata Knight Riders,2020,14,7,7,50.0
+Kolkata Knight Riders,2021,17,9,8,52.94
+Kolkata Knight Riders,2022,14,6,8,42.86
+Kolkata Knight Riders,2023,14,6,8,42.86
+Kolkata Knight Riders,2024,14,11,3,78.57
+Lucknow Super Giants,2022,15,9,6,60.0
+Lucknow Super Giants,2023,15,8,7,53.33
+Lucknow Super Giants,2024,14,7,7,50.0
+Mumbai Indians,2008,14,7,7,50.0
+Mumbai Indians,2009,13,5,8,38.46
+Mumbai Indians,2010,16,11,5,68.75
+Mumbai Indians,2011,16,10,6,62.5
+Mumbai Indians,2012,17,10,7,58.82
+Mumbai Indians,2013,19,13,6,68.42
+Mumbai Indians,2014,15,7,8,46.67
+Mumbai Indians,2015,16,10,6,62.5
+Mumbai Indians,2016,14,7,7,50.0
+Mumbai Indians,2017,17,12,5,70.59
+Mumbai Indians,2018,14,6,8,42.86
+Mumbai Indians,2019,16,11,5,68.75
+Mumbai Indians,2020,16,11,5,68.75
+Mumbai Indians,2021,14,7,7,50.0
+Mumbai Indians,2022,14,4,10,28.57
+Mumbai Indians,2023,16,9,7,56.25
+Mumbai Indians,2024,14,4,10,28.57
+Namibia,2019,4,3,1,75.0
+Namibia,2020,3,1,2,33.33
+Namibia,2021,1,1,0,100.0
+Namibia,2022,20,13,7,65.0
+Namibia,2023,10,3,7,30.0
+Nepal,2019,3,2,1,66.67
+Nepal,2020,4,2,2,50.0
+Nepal,2021,6,4,2,66.67
+Nepal,2022,21,7,14,33.33
+Nepal,2023,21,14,7,66.67
+Netherlands,2019,2,2,0,100.0
+Netherlands,2021,6,3,3,50.0
+Netherlands,2022,15,0,15,0.0
+Netherlands,2023,13,6,7,46.15
+New Zealand,2018,3,1,2,33.33
+New Zealand,2019,21,14,7,66.67
+New Zealand,2020,4,3,1,75.0
+New Zealand,2021,3,3,0,100.0
+New Zealand,2022,15,10,5,66.67
+New Zealand,2023,18,7,11,38.89
+Oman,2019,5,3,2,60.0
+Oman,2020,6,5,1,83.33
+Oman,2021,8,5,3,62.5
+Oman,2022,16,7,9,43.75
+Oman,2023,9,2,7,22.22
+Pakistan,2018,4,2,2,50.0
+Pakistan,2019,24,10,14,41.67
+Pakistan,2020,3,3,0,100.0
+Pakistan,2021,6,2,4,33.33
+Pakistan,2022,9,8,1,88.89
+Pakistan,2023,15,10,5,66.67
+Papua New Guinea,2019,9,1,8,11.11
+Papua New Guinea,2021,8,0,8,0.0
+Papua New Guinea,2022,18,5,13,27.78
+Papua New Guinea,2023,11,3,8,27.27
+Punjab Kings,2008,15,10,5,66.67
+Punjab Kings,2009,14,7,7,50.0
+Punjab Kings,2010,14,4,10,28.57
+Punjab Kings,2011,14,7,7,50.0
+Punjab Kings,2012,16,8,8,50.0
+Punjab Kings,2013,16,8,8,50.0
+Punjab Kings,2014,17,12,5,70.59
+Punjab Kings,2015,14,3,11,21.43
+Punjab Kings,2016,14,4,10,28.57
+Punjab Kings,2017,14,7,7,50.0
+Punjab Kings,2018,14,6,8,42.86
+Punjab Kings,2019,14,6,8,42.86
+Punjab Kings,2020,14,6,8,42.86
+Punjab Kings,2021,14,6,8,42.86
+Punjab Kings,2022,14,7,7,50.0
+Punjab Kings,2023,14,6,8,42.86
+Punjab Kings,2024,14,5,9,35.71
+Rajasthan Royals,2008,16,13,3,81.25
+Rajasthan Royals,2009,13,6,7,46.15
+Rajasthan Royals,2010,14,6,8,42.86
+Rajasthan Royals,2011,13,6,7,46.15
+Rajasthan Royals,2012,16,7,9,43.75
+Rajasthan Royals,2013,18,11,7,61.11
+Rajasthan Royals,2014,14,7,7,50.0
+Rajasthan Royals,2015,14,7,7,50.0
+Rajasthan Royals,2018,15,7,8,46.67
+Rajasthan Royals,2019,14,5,9,35.71
+Rajasthan Royals,2020,14,6,8,42.86
+Rajasthan Royals,2021,14,5,9,35.71
+Rajasthan Royals,2022,17,10,7,58.82
+Rajasthan Royals,2023,14,7,7,50.0
+Rajasthan Royals,2024,15,9,6,60.0
+Rising Pune Supergiant,2011,14,4,10,28.57
+Rising Pune Supergiant,2012,16,4,12,25.0
+Rising Pune Supergiant,2013,16,4,12,25.0
+Rising Pune Supergiant,2016,14,5,9,35.71
+Rising Pune Supergiant,2017,16,10,6,62.5
+Royal Challengers Bangalore,2008,14,4,10,28.57
+Royal Challengers Bangalore,2009,16,9,7,56.25
+Royal Challengers Bangalore,2010,16,8,8,50.0
+Royal Challengers Bangalore,2011,16,10,6,62.5
+Royal Challengers Bangalore,2012,15,8,7,53.33
+Royal Challengers Bangalore,2013,16,9,7,56.25
+Royal Challengers Bangalore,2014,14,5,9,35.71
+Royal Challengers Bangalore,2015,16,8,8,50.0
+Royal Challengers Bangalore,2016,16,9,7,56.25
+Royal Challengers Bangalore,2017,13,3,10,23.08
+Royal Challengers Bangalore,2018,14,6,8,42.86
+Royal Challengers Bangalore,2019,14,5,9,35.71
+Royal Challengers Bangalore,2020,15,7,8,46.67
+Royal Challengers Bangalore,2021,15,9,6,60.0
+Royal Challengers Bangalore,2022,16,9,7,56.25
+Royal Challengers Bangalore,2023,14,7,7,50.0
+Royal Challengers Bengaluru,2024,15,7,8,46.67
+Scotland,2019,9,5,4,55.56
+Scotland,2021,5,4,1,80.0
+Scotland,2022,20,14,6,70.0
+Scotland,2023,11,7,4,63.64
+South Africa,2018,6,5,1,83.33
+South Africa,2019,18,9,9,50.0
+South Africa,2020,5,4,1,80.0
+South Africa,2021,9,4,5,44.44
+South Africa,2022,11,6,5,54.55
+South Africa,2023,12,8,4,66.67
+Sri Lanka,2018,4,2,2,50.0
+Sri Lanka,2019,21,8,13,38.1
+Sri Lanka,2020,3,3,0,100.0
+Sri Lanka,2021,14,4,10,28.57
+Sri Lanka,2022,11,7,4,63.64
+Sri Lanka,2023,22,14,8,63.64
+Sunrisers Hyderabad,2008,14,2,12,14.29
+Sunrisers Hyderabad,2009,16,9,7,56.25
+Sunrisers Hyderabad,2010,16,8,8,50.0
+Sunrisers Hyderabad,2011,14,6,8,42.86
+Sunrisers Hyderabad,2012,15,4,11,26.67
+Sunrisers Hyderabad,2013,17,10,7,58.82
+Sunrisers Hyderabad,2014,14,6,8,42.86
+Sunrisers Hyderabad,2015,14,7,7,50.0
+Sunrisers Hyderabad,2016,17,11,6,64.71
+Sunrisers Hyderabad,2017,14,8,6,57.14
+Sunrisers Hyderabad,2018,17,10,7,58.82
+Sunrisers Hyderabad,2019,15,6,9,40.0
+Sunrisers Hyderabad,2020,16,8,8,50.0
+Sunrisers Hyderabad,2021,14,3,11,21.43
+Sunrisers Hyderabad,2022,14,6,8,42.86
+Sunrisers Hyderabad,2023,14,4,10,28.57
+Sunrisers Hyderabad,2024,16,9,7,56.25
+United Arab Emirates,2019,9,3,6,33.33
+United Arab Emirates,2020,3,2,1,66.67
+United Arab Emirates,2021,2,1,1,50.0
+United Arab Emirates,2022,21,11,10,52.38
+United Arab Emirates,2023,26,10,16,38.46
+United States of America,2019,8,6,2,75.0
+United States of America,2020,4,0,4,0.0
+United States of America,2021,6,3,3,50.0
+United States of America,2022,19,10,9,52.63
+United States of America,2023,11,4,7,36.36
+West Indies,2018,8,3,5,37.5
+West Indies,2019,25,10,15,40.0
+West Indies,2020,6,2,4,33.33
+West Indies,2021,9,4,5,44.44
+West Indies,2022,21,6,15,28.57
+West Indies,2023,15,8,7,53.33
+Zimbabwe,2018,6,0,6,0.0
+Zimbabwe,2019,8,2,6,25.0
+Zimbabwe,2020,6,0,6,0.0
+Zimbabwe,2021,5,2,3,40.0
+Zimbabwe,2022,15,4,11,26.67
+Zimbabwe,2023,12,7,5,58.33

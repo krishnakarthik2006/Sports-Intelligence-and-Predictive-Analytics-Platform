@@ -1,0 +1,21 @@
+player,country,tour,tournaments,years_active,matches_played,matches_won,titles,finals,semis,slam_titles,slam_finals,total_aces,total_dfs,first_year,last_year,career_win_pct,career_span,titles_per_year
+Alexander Zverev,Germany,ATP,19,8,273,171,22,22,33,5,22,1387,836,2016,2023,62.64,8,2.75
+Andy Murray,Great Britain,ATP,19,14,502,300,39,39,53,5,39,2388,1467,2010,2023,59.76,14,2.79
+Angelique Kerber,Germany,WTA,18,14,345,178,20,20,29,1,20,1358,1074,2010,2023,51.59,14,1.43
+Aryna Sabalenka,Belarus,WTA,18,6,163,95,13,13,17,1,13,688,485,2018,2023,58.28,6,2.17
+Ashleigh Barty,Australia,WTA,18,8,268,170,23,23,33,7,23,1346,804,2015,2022,63.43,8,2.88
+Carlos Alcaraz,Spain,ATP,17,3,86,53,5,5,11,0,5,409,231,2021,2023,61.63,3,1.67
+Caroline Wozniacki,Denmark,WTA,18,11,327,189,23,23,37,3,23,1458,964,2010,2020,57.8,11,2.09
+Coco Gauff,USA,WTA,18,4,111,60,5,5,8,2,5,464,324,2020,2023,54.05,4,1.25
+Daniil Medvedev,Russia,ATP,19,7,247,152,19,19,24,3,19,1225,788,2017,2023,61.54,7,2.71
+Iga Swiatek,Poland,WTA,17,5,149,100,16,16,18,2,16,883,497,2019,2023,67.11,5,3.2
+Jannik Sinner,Italy,ATP,18,4,134,84,7,7,16,2,7,702,433,2020,2023,62.69,4,1.75
+Naomi Osaka,Japan,WTA,18,6,179,108,15,15,19,2,15,916,517,2018,2023,60.34,6,2.5
+Novak Djokovic,Serbia,ATP,19,14,653,461,70,70,91,10,70,3643,1984,2010,2023,70.6,14,5.0
+Rafael Nadal,Spain,ATP,19,14,544,367,55,55,71,12,55,2794,1570,2010,2023,67.46,14,3.93
+Roger Federer,Switzerland,ATP,19,13,440,292,46,46,54,5,46,2288,1267,2010,2022,66.36,13,3.54
+Serena Williams,USA,WTA,18,13,513,355,55,55,67,13,55,2907,1428,2010,2022,69.2,13,4.23
+Simona Halep,Romania,WTA,18,14,398,237,28,28,36,6,28,1927,1214,2010,2023,59.55,14,2.0
+Stan Wawrinka,Switzerland,ATP,19,13,310,170,20,20,27,2,20,1338,859,2010,2022,54.84,13,1.54
+Stefanos Tsitsipas,Greece,ATP,19,6,218,132,15,15,24,1,15,1023,644,2018,2023,60.55,6,2.5
+Victoria Azarenka,Belarus,WTA,18,14,401,232,33,33,43,4,33,1786,1219,2010,2023,57.86,14,2.36

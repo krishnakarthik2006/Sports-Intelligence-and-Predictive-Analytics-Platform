@@ -1,0 +1,109 @@
+tournament,category,players_entered,editions,total_matches,golds,silvers,bronzes,prestige
+Olympics,Mixed Doubles,4,13,87,3,4,2,5
+Olympics,Women's Doubles,1,1,2,0,0,0,5
+Olympics,Men's Singles,7,13,131,2,8,2,5
+Olympics,Men's Doubles,5,13,85,1,5,0,5
+Olympics,Women's Singles,6,14,163,7,5,2,5
+BWF World Championships,Men's Doubles,5,12,102,7,4,1,4
+Thomas Cup,Men's Doubles,5,12,76,3,3,0,4
+Sudirman Cup,Mixed Doubles,4,14,80,0,4,0,4
+BWF World Championships,Women's Singles,6,14,149,5,5,1,4
+BWF World Championships,Men's Singles,7,13,98,4,4,1,4
+BWF World Championships,Mixed Doubles,4,13,95,3,5,1,4
+BWF World Championships,Women's Doubles,1,2,4,0,0,0,4
+Sudirman Cup,Women's Doubles,1,2,5,0,0,0,4
+Uber Cup,Women's Doubles,1,2,5,0,0,0,4
+Thomas Cup,Men's Singles,7,14,109,4,4,0,4
+Sudirman Cup,Women's Singles,6,14,127,3,4,0,4
+Uber Cup,Women's Singles,6,14,103,5,2,0,4
+Sudirman Cup,Men's Doubles,5,13,67,1,2,0,4
+Sudirman Cup,Men's Singles,7,14,130,5,3,0,4
+Commonwealth Games,Men's Singles,7,12,156,3,5,6,3
+BWF World Tour Finals,Women's Singles,6,14,99,1,2,0,3
+Asian Games,Women's Doubles,1,2,5,0,0,0,3
+Asian Games,Mixed Doubles,4,14,68,1,2,1,3
+Asian Games,Men's Singles,7,14,112,4,3,1,3
+Asian Games,Men's Doubles,5,11,61,1,0,2,3
+BWF World Tour Finals,Men's Doubles,5,13,105,4,2,0,3
+BWF World Tour Finals,Men's Singles,7,13,127,4,2,0,3
+BWF World Tour Finals,Mixed Doubles,4,12,74,2,4,0,3
+Commonwealth Games,Women's Singles,6,13,135,2,7,3,3
+Indonesia Open,Mixed Doubles,4,13,98,3,5,0,3
+Commonwealth Games,Men's Doubles,5,10,69,1,2,1,3
+Commonwealth Games,Mixed Doubles,4,13,92,2,3,2,3
+Commonwealth Games,Women's Doubles,1,3,11,1,0,0,3
+Asian Championships,Mixed Doubles,4,9,38,0,1,0,3
+Asian Championships,Women's Singles,6,14,143,5,5,2,3
+Asian Championships,Women's Doubles,1,1,2,0,0,0,3
+Asian Games,Women's Singles,6,13,74,1,2,1,3
+All England Open,Women's Singles,6,13,128,2,5,0,3
+Asian Championships,Men's Doubles,5,14,95,2,5,1,3
+Asian Championships,Men's Singles,7,13,146,8,3,2,3
+All England Open,Men's Doubles,5,9,72,2,4,0,3
+All England Open,Men's Singles,7,14,110,4,4,0,3
+All England Open,Mixed Doubles,4,14,103,0,4,0,3
+All England Open,Women's Doubles,1,3,6,0,0,0,3
+Indonesia Open,Men's Singles,7,14,125,2,3,0,3
+Indonesia Open,Women's Singles,6,14,140,3,5,0,3
+Indonesia Open,Men's Doubles,5,11,60,0,2,0,3
+Indonesia Open,Women's Doubles,1,4,8,0,0,0,3
+Denmark Open,Men's Doubles,5,12,64,1,1,0,2
+China Open,Men's Singles,6,14,117,4,2,0,2
+China Open,Women's Singles,6,14,121,3,3,0,2
+Denmark Open,Men's Singles,6,14,96,5,2,0,2
+China Open,Men's Doubles,5,13,72,4,1,0,2
+China Open,Mixed Doubles,4,11,56,1,1,0,2
+All India Open,Women's Singles,6,13,135,5,3,0,2
+All India Open,Men's Doubles,5,14,72,2,0,0,2
+All India Open,Mixed Doubles,4,12,98,3,1,0,2
+All India Open,Men's Singles,7,14,104,3,3,0,2
+All India Open,Women's Doubles,1,2,4,0,0,0,2
+China Open,Women's Doubles,1,4,10,0,0,0,2
+Denmark Open,Women's Singles,6,12,105,3,2,0,2
+Denmark Open,Women's Doubles,1,1,2,0,0,0,2
+Denmark Open,Mixed Doubles,4,13,78,0,1,0,2
+Japan Open,Mixed Doubles,4,13,54,0,2,0,2
+Japan Open,Men's Doubles,5,11,62,1,2,0,2
+India Open,Women's Doubles,1,3,10,0,0,0,2
+Japan Open,Men's Singles,7,13,137,2,10,0,2
+French Open,Men's Doubles,4,10,74,2,2,0,2
+India Open,Mixed Doubles,4,12,83,5,0,0,2
+India Open,Men's Singles,7,14,141,4,3,0,2
+India Open,Men's Doubles,5,12,84,1,2,0,2
+French Open,Women's Singles,6,14,113,4,0,0,2
+French Open,Women's Doubles,1,3,10,0,0,0,2
+India Open,Women's Singles,6,12,106,2,4,0,2
+French Open,Mixed Doubles,4,11,73,2,1,0,2
+French Open,Men's Singles,7,14,91,1,3,0,2
+Malaysia Open,Women's Doubles,1,3,12,0,1,0,2
+Malaysia Open,Women's Singles,6,13,104,4,1,0,2
+Malaysia Open,Men's Singles,7,13,131,3,6,0,2
+Malaysia Open,Mixed Doubles,4,13,76,2,0,0,2
+Malaysia Open,Men's Doubles,5,14,83,3,2,0,2
+Korea Open,Women's Singles,6,12,114,5,3,0,2
+Korea Open,Mixed Doubles,4,14,109,4,5,0,2
+Korea Open,Women's Doubles,1,2,4,0,0,0,2
+Japan Open,Women's Singles,6,13,105,1,5,0,2
+Japan Open,Women's Doubles,1,3,8,0,0,0,2
+Korea Open,Men's Singles,6,14,104,5,2,0,2
+Korea Open,Men's Doubles,5,13,82,1,1,0,2
+Singapore Open,Women's Singles,6,14,103,4,2,0,2
+Singapore Open,Women's Doubles,1,3,6,0,0,0,2
+Singapore Open,Mixed Doubles,4,12,65,2,3,0,2
+Singapore Open,Men's Singles,7,14,135,5,2,0,2
+Swiss Open,Mixed Doubles,4,12,98,5,4,0,2
+Swiss Open,Men's Singles,7,14,108,2,3,0,2
+Swiss Open,Men's Doubles,5,13,77,3,1,0,2
+Singapore Open,Men's Doubles,5,13,76,3,1,0,2
+Swiss Open,Women's Doubles,1,1,4,0,0,0,2
+Swiss Open,Women's Singles,6,13,112,1,3,0,2
+Thailand Open,Men's Doubles,5,12,67,3,1,0,2
+Thailand Open,Women's Singles,6,13,128,2,4,0,2
+Thailand Open,Mixed Doubles,4,12,60,1,1,0,2
+Thailand Open,Women's Doubles,1,3,6,0,0,0,2
+Thailand Open,Men's Singles,7,13,99,2,2,0,2
+Syed Modi International,Women's Singles,6,13,103,2,2,0,1
+Syed Modi International,Men's Doubles,5,13,51,0,0,0,1
+Syed Modi International,Women's Doubles,1,4,9,0,0,0,1
+Syed Modi International,Mixed Doubles,4,13,97,3,1,0,1
+Syed Modi International,Men's Singles,7,14,121,3,2,0,1
