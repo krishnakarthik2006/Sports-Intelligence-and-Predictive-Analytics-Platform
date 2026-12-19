@@ -158,12 +158,12 @@ def show():
                               y_cols=["runs"],
                               labels=["Runs"],
                               title="Runs Per Season", height=340)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
         with col_b:
             fig = line_chart(year_bat, x="year", y="avg",
                              title="Batting Average Per Season", height=340)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
         # Distribution of innings scores
         st.markdown('<p class="section-header">Innings Score Distribution</p>',
@@ -175,7 +175,7 @@ def show():
         bucket_counts.columns = ["Score Range","Innings"]
         fig = bar_chart(bucket_counts, x="Score Range", y="Innings",
                         title=f"{player} — Score Distribution", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
         # Runs vs SR scatter
         st.markdown('<p class="section-header">Runs vs Strike Rate (per Innings)</p>',
@@ -184,7 +184,7 @@ def show():
         fig = scatter_chart(scatter_data, x="bat_runs", y="bat_strike_rate",
                             color="year", hover_name="opponent",
                             title="Runs vs Strike Rate per Innings", height=380)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Bowling over time ──────────────────────────────────────────────────────
     if role in ["Bowler", "All-Rounder"]:
@@ -206,11 +206,11 @@ def show():
         with col_e:
             fig = bar_chart(year_bowl, x="year", y="wickets",
                             title="Wickets Per Season", height=320)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         with col_f:
             fig = line_chart(year_bowl, x="year", y="economy",
                              title="Economy Rate Trend", height=320)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
     # ── Recent form (last 10 innings / bowling spells) ────────────────────────
     st.markdown('<p class="section-header">Recent Form – Last 10 Matches</p>',
@@ -224,12 +224,12 @@ def show():
     if role in ["Batsman", "All-Rounder"]:
         fig = bar_chart(recent.sort_values("date"), x="match_label", y="bat_runs",
                         title="Runs in Last 10 Innings", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     if role in ["Bowler", "All-Rounder"]:
         fig = bar_chart(recent.sort_values("date"), x="match_label", y="bowl_wickets",
                         title="Wickets in Last 10 Matches", height=300)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Raw data table ────────────────────────────────────────────────────────
     with st.expander("📋 View Match-by-Match Data"):
@@ -238,4 +238,4 @@ def show():
                      "bowl_overs","bowl_wickets","bowl_runs","bowl_economy"]
         disp = recent[[c for c in show_cols if c in recent.columns]].copy()
         disp["date"] = disp["date"].astype(str).str[:10]
-        st.dataframe(disp.reset_index(drop=True), use_container_width=True)
+        st.dataframe(disp.reset_index(drop=True), width="stretch")

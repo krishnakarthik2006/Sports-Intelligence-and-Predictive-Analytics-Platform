@@ -63,7 +63,7 @@ def show():
         fmt_counts.columns = ["Format", "Matches"]
         fig = donut_chart(fmt_counts["Format"], fmt_counts["Matches"],
                           title="Matches by Format")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_b:
         st.markdown('<p class="section-header">🏸 Badminton – Events Breakdown</p>',
@@ -72,7 +72,7 @@ def show():
         bad_cat.columns = ["Category", "Players"]
         fig = donut_chart(bad_cat["Category"], bad_cat["Players"],
                           title="Players by Category")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Matches per year ──────────────────────────────────────────────────────
     st.markdown('<p class="section-header">📅 Cricket Matches Per Year (All Formats)</p>',
@@ -80,7 +80,7 @@ def show():
     yr_data = matches.groupby(["year","format"]).size().reset_index(name="matches")
     fig = bar_chart(yr_data, x="year", y="matches", color="format",
                     title="Matches Played Per Year by Format", height=350)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Top run scorers ───────────────────────────────────────────────────────
     col_c, col_d = st.columns(2)
@@ -92,7 +92,7 @@ def show():
                    .nlargest(10).reset_index())
         fig = bar_chart(top_bat, x="total_runs", y="player",
                         title="Runs Scored", orientation="h", height=380)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_d:
         st.markdown('<p class="section-header">🏸 Top Badminton Players by Titles</p>',
@@ -100,7 +100,7 @@ def show():
         top_titles = bad_agg.nlargest(10, "titles")[["player","titles","medals","country"]]
         fig = bar_chart(top_titles, x="titles", y="player",
                         title="Tournament Titles", orientation="h", height=380)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Win% heatmap by team ──────────────────────────────────────────────────
     st.markdown('<p class="section-header">🏏 IPL Team Win Percentage by Season</p>',
@@ -146,7 +146,7 @@ def show():
         title=dict(text="Win % per Team per Season",
                    font=dict(color="#FFF", size=15)),
     )
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Project structure info ────────────────────────────────────────────────
     st.markdown('<p class="section-header">📋 Project Structure</p>',

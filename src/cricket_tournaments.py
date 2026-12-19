@@ -27,7 +27,7 @@ def show():
     tourn_counts.columns = ["Tournament","Matches"]
     fig = bar_chart(tourn_counts.nlargest(15,"Matches"), x="Matches", y="Tournament",
                     title="Matches per Tournament (Top 15)", orientation="h", height=400)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Team performance in selected tournament ───────────────────────────────
     st.markdown('<p class="section-header">Team Performance in a Tournament</p>',
@@ -59,7 +59,7 @@ def show():
         yr_tourn = tourn_m.groupby("year").size().reset_index(name="matches")
         fig = line_chart(yr_tourn, x="year", y="matches",
                          title=f"{sel_tourn} — Matches per Year", height=300)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── All teams in tournament ───────────────────────────────────────────────
     st.markdown('<p class="section-header">All Team Performance in this Tournament</p>',
@@ -71,11 +71,11 @@ def show():
                           y_cols=["wins","losses"],
                           labels=["Wins","Losses"],
                           title=f"Team W/L in {sel_tourn}", height=380)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
         fig2 = bar_chart(all_in_tourn, x="team", y="win_pct",
                          title=f"Win % in {sel_tourn}", height=340)
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch")
 
     # ── IPL Champions (season winners) ───────────────────────────────────────
     ipl_m = matches[matches["format"] == "T20"].copy()
@@ -96,13 +96,13 @@ def show():
         with col_e:
             fig = bar_chart(champion_counts, x="Titles", y="Team",
                             title="IPL Titles Won", orientation="h", height=350)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         with col_f:
             fig = donut_chart(champion_counts["Team"], champion_counts["Titles"],
                               title="IPL Title Distribution")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
-        st.dataframe(season_finals.reset_index(drop=True), use_container_width=True)
+        st.dataframe(season_finals.reset_index(drop=True), width="stretch")
 
     # ── International tournament summary ──────────────────────────────────────
     intl_m = matches[matches["format"].isin(["ODI","T20I"])].copy()
@@ -134,4 +134,4 @@ def show():
                     index="Team", columns="Tournament",
                     values="Win %", aggfunc="mean"
                 ).fillna(0).round(1)
-                st.dataframe(pivot, use_container_width=True)
+                st.dataframe(pivot, width="stretch")

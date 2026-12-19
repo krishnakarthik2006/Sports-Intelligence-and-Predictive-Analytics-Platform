@@ -179,7 +179,7 @@ with st.sidebar:
             if st.button(
                 btn_label,
                 key=f"nav_{page_key}",
-                use_container_width=True,
+                width="stretch",
             ):
                 nav_to(page_key)
                 st.rerun()

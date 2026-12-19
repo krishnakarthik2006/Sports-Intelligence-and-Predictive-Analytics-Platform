@@ -97,7 +97,7 @@ def show():
     step_counts.columns = ["Step","Count"]
     fig = bar_chart(step_counts, x="Step", y="Count",
                     title="Preprocessing Steps by Category", height=300)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Feature engineering details ────────────────────────────────────────────
     st.markdown('<p class="section-header">Feature Engineering Details</p>',
@@ -122,7 +122,7 @@ def show():
         ]
         fe_df = pd.DataFrame(fe_cricket,
                              columns=["Feature","Description","Method"])
-        st.dataframe(fe_df, use_container_width=True)
+        st.dataframe(fe_df, width="stretch")
 
     with fe_tabs[1]:
         st.markdown("**New columns created from player-level match data:**")
@@ -141,7 +141,7 @@ def show():
         ]
         fe_df2 = pd.DataFrame(fe_player,
                               columns=["Feature","Description","Method"])
-        st.dataframe(fe_df2, use_container_width=True)
+        st.dataframe(fe_df2, width="stretch")
 
     with fe_tabs[2]:
         st.markdown("**New columns created from badminton tournament data:**")
@@ -152,7 +152,7 @@ def show():
             ("decade",          "year // 5 × 5 (5-year period)",     "Binning"),
         ]
         fe_df3 = pd.DataFrame(fe_bad, columns=["Feature","Description","Method"])
-        st.dataframe(fe_df3, use_container_width=True)
+        st.dataframe(fe_df3, width="stretch")
 
     # ── Data quality summary ───────────────────────────────────────────────────
     st.markdown('<p class="section-header">Final Dataset Quality Summary</p>',
@@ -169,7 +169,7 @@ def show():
          "Features": players.shape[1],  "Null %": f"{players.isnull().sum().sum() / players.size * 100:.2f}%",
          "Duplicates": players.duplicated().sum()},
     ]
-    st.dataframe(pd.DataFrame(quality_data), use_container_width=True)
+    st.dataframe(pd.DataFrame(quality_data), width="stretch")
 
     # ── Data wrangling operations ──────────────────────────────────────────────
     st.markdown('<p class="section-header">Data Wrangling Operations Performed</p>',

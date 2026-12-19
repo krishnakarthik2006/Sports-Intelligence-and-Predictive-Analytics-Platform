@@ -44,7 +44,7 @@ def show():
             [int(vrow["bat_first_wins"]), int(vrow["chase_wins"])],
             title="Match Outcome by Batting Order"
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_b:
         avg1 = float(vrow["avg_first_innings"])
@@ -70,7 +70,7 @@ def show():
             )
             fig.update_xaxes(gridcolor="#2A2E3E")
             fig.update_yaxes(gridcolor="#2A2E3E")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         else:
             st.info("Score data not available for this venue. "
                     "Run the ODI subprocess to enrich the dataset.")
@@ -83,7 +83,7 @@ def show():
         yr_vm = vm.groupby("year").size().reset_index(name="matches")
         fig = bar_chart(yr_vm, x="year", y="matches",
                         title=f"Matches at {venue.split(',')[0]} per Year", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Scores distribution at this venue ────────────────────────────────────
         st.markdown('<p class="section-header">Score Distribution at Venue</p>',
@@ -106,7 +106,7 @@ def show():
             )
             fig2.update_xaxes(gridcolor="#2A2E3E")
         fig2.update_yaxes(gridcolor="#2A2E3E")
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch")
 
         # Top teams at venue
         st.markdown('<p class="section-header">Top Teams at this Venue</p>',
@@ -125,8 +125,8 @@ def show():
         team_v_df = pd.DataFrame(team_records).sort_values("Win %", ascending=False)
         fig3 = bar_chart(team_v_df, x="Team", y="Win %",
                          title=f"Team Win % at {venue.split(',')[0]}", height=340)
-        st.plotly_chart(fig3, use_container_width=True)
-        st.dataframe(team_v_df.reset_index(drop=True), use_container_width=True)
+        st.plotly_chart(fig3, width="stretch")
+        st.dataframe(team_v_df.reset_index(drop=True), width="stretch")
 
     # ── All venues comparison ─────────────────────────────────────────────────
     st.markdown('<p class="section-header">All Venues — Bat-First Win % Comparison</p>',
@@ -138,4 +138,4 @@ def show():
         title="Batting-First Win % (Top 15 Venues by Matches Played)",
         orientation="h", height=420,
     )
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")

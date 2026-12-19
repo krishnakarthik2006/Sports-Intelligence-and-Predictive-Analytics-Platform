@@ -111,7 +111,7 @@ def show():
     # ── Predict ────────────────────────────────────────────────────────────────
     st.markdown("")
     predict_btn = st.button("🔮  Predict Match Outcome", type="primary",
-                            use_container_width=True)
+                            width="stretch")
 
     if predict_btn:
         try:
@@ -192,7 +192,7 @@ def show():
             )
             fig.update_xaxes(gridcolor="#2A2E3E", showticklabels=False)
             fig.update_yaxes(gridcolor="rgba(0,0,0,0)")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
             # ── Input summary ─────────────────────────────────────────────────
             with st.expander("📋 Prediction Input Summary"):
@@ -210,7 +210,7 @@ def show():
                         model_choice,
                     ]
                 })
-                st.dataframe(input_summary, use_container_width=True)
+                st.dataframe(input_summary, width="stretch")
 
         except Exception as e:
             st.error(f"Prediction failed: {e}")

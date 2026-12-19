@@ -73,7 +73,7 @@ def _team_tab():
         fig = donut_chart(["Wins","Draws","Losses"],
                           [int(ts["wins"]),int(ts["draws"]),int(ts["losses"])],
                           title=f"{team} — Result Split")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_b:
         st.markdown('<p class="section-header">Goals For vs Against</p>', unsafe_allow_html=True)
@@ -87,7 +87,7 @@ def _team_tab():
         fig.update_layout(height=320, paper_bgcolor="#0E1117", plot_bgcolor="#0E1117",
                           font=dict(color="#E0E0E0"), margin=dict(l=40,r=20,t=40,b=40))
         fig.update_yaxes(gridcolor="#2A2E3E")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # Year-wise trend
     st.markdown('<p class="section-header">Year-wise Performance</p>', unsafe_allow_html=True)
@@ -98,16 +98,16 @@ def _team_tab():
             fig = grouped_bar(ty, x="year", y_cols=["wins","draws","losses"],
                               labels=["Wins","Draws","Losses"],
                               title="Season Results", height=320)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         with col_d:
             fig = line_chart(ty, x="year", y="win_pct",
                              title="Win % Trend", height=320)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
         fig = grouped_bar(ty, x="year", y_cols=["goals_for","goals_against"],
                           labels=["Goals For","Goals Against"],
                           title="Goals Per Season", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # Last 10 matches
     st.markdown('<p class="section-header">Last 10 Matches</p>', unsafe_allow_html=True)
@@ -140,13 +140,13 @@ def _team_tab():
         )
         fig.update_xaxes(gridcolor="#2A2E3E")
         fig.update_yaxes(gridcolor="#2A2E3E")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
         disp = recent[["date","opponent","competition","scored","conceded",
                         "result_lbl","venue"]].rename(columns={
             "scored":"GF","conceded":"GA","result_lbl":"Result"})
         disp["date"] = disp["date"].astype(str).str[:10]
-        st.dataframe(disp.reset_index(drop=True), use_container_width=True)
+        st.dataframe(disp.reset_index(drop=True), width="stretch")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -203,7 +203,7 @@ def _player_tab():
         fig = grouped_bar(yr_goals, x="year", y_cols=["goals","assists"],
                           labels=["Goals","Assists"],
                           title="Goals & Assists per Season", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_b:
         st.markdown('<p class="section-header">Shot Accuracy Trend</p>', unsafe_allow_html=True)
@@ -215,7 +215,7 @@ def _player_tab():
                                        (yr_acc["sot"]/yr_acc["shots"]*100).round(1), 0)
         fig = line_chart(yr_acc, x="year", y="accuracy",
                          title="Shot Accuracy % per Season", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # Goals distribution (0,1,2,3+)
     st.markdown('<p class="section-header">Goals per Game Distribution</p>',
@@ -225,7 +225,7 @@ def _player_tab():
     goal_dist = goal_dist.sort_values("Goals in Match")
     fig = bar_chart(goal_dist, x="Goals in Match", y="Matches",
                     title="Goals per Game Distribution", height=300)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # Last 10 matches table
     st.markdown('<p class="section-header">Recent Form — Last 10 Matches</p>',
@@ -234,7 +234,7 @@ def _player_tab():
     disp = recent[["date","competition","opponent","goals","assists",
                    "shots","minutes_played","yellow_cards","match_result"]].copy()
     disp["date"] = disp["date"].astype(str).str[:10]
-    st.dataframe(disp.reset_index(drop=True), use_container_width=True)
+    st.dataframe(disp.reset_index(drop=True), width="stretch")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -282,7 +282,7 @@ def _standings_tab():
         return [""]*len(row)
 
     st.dataframe(table_df.style.apply(highlight_pos, axis=1),
-                 use_container_width=True, height=580)
+                 width="stretch", height=580)
 
     st.markdown("""
     <div style="display:flex;gap:16px;font-size:12px;color:#888;margin-top:6px;">
@@ -309,7 +309,7 @@ def _standings_tab():
                       title=dict(text="Cumulative Goals Scored in Season",
                                  font=dict(color="#FFF",size=14)))
     fig.update_xaxes(gridcolor="#2A2E3E"); fig.update_yaxes(gridcolor="#2A2E3E")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # Goal distribution chart
     col_e, col_f = st.columns(2)
@@ -318,14 +318,14 @@ def _standings_tab():
         result_counts.columns = ["Result","Count"]
         fig = donut_chart(result_counts["Result"], result_counts["Count"],
                           title="Match Result Distribution")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_f:
         goals_dist = sub["total_goals"].value_counts().sort_index().reset_index()
         goals_dist.columns = ["Total Goals","Matches"]
         fig = bar_chart(goals_dist, x="Total Goals", y="Matches",
                         title="Goals per Match Distribution", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -407,7 +407,7 @@ def _compare_tab():
         rv2 = [nrm(s2["win_pct"],mx[0]), nrm(s2["gf"],mx[1]),
                nrm(max(0,100-s2["ga"]),100), nrm(s2["cs"],mx[3]), nrm(s2["pts"],mx[4])]
         fig = radar_chart(m_cats,[rv1,rv2],[t1,t2],title="Team Radar Comparison")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
         # H2H
         h2h = matches[
@@ -422,7 +422,7 @@ def _compare_tab():
             dr  = len(h2h[h2h["result"]=="Draw"])
             fig = donut_chart([t1,"Draw",t2],[h1w,dr,h2w],
                               title=f"H2H Results ({len(h2h)} matches)")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
     else:  # Players
         all_players = sorted(player_agg["player"].unique())
@@ -491,4 +491,4 @@ def _compare_tab():
                           title=dict(text="Player Stats Comparison",
                                      font=dict(color="#FFF",size=14)))
         fig.update_xaxes(gridcolor="#2A2E3E"); fig.update_yaxes(gridcolor="#2A2E3E")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")

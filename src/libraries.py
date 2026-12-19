@@ -53,7 +53,7 @@ def _mpl_style():
     })
 
 def _show(fig):
-    st.pyplot(fig, use_container_width=True)
+    st.pyplot(fig, width="stretch")
     plt.close(fig)
 
 def _code(s):
@@ -152,7 +152,7 @@ player_agg["perf_tier"] = np.where(
         demo["bat_avg"] >= 40, "Elite",
         np.where(demo["bat_avg"] >= 25, "Good", "Developing")
     )
-    st.dataframe(demo.head(10), use_container_width=True)
+    st.dataframe(demo.head(10), width="stretch")
 
     # C. Broadcasting
     st.markdown("### C · Broadcasting — Normalising to 0–100 Scale")
@@ -169,7 +169,7 @@ normalised = (arr - arr.min()) / (arr.max() - arr.min()) * 100
             ((demo2[score_col] - arr.min()) / rng * 100).round(2),
             0.0
         )
-        st.dataframe(demo2.head(8), use_container_width=True)
+        st.dataframe(demo2.head(8), width="stretch")
 
     # D. Outlier detection
     st.markdown("### D · Outlier Detection with `np.percentile()`")
@@ -236,7 +236,7 @@ print(df.isnull().sum())
     c3.metric("Null cells", int(matches.isnull().sum().sum()))
     with st.expander("Column dtypes"):
         st.dataframe(matches.dtypes.reset_index().rename(
-            columns={"index":"Column",0:"dtype"}), use_container_width=True)
+            columns={"index":"Column",0:"dtype"}), width="stretch")
 
     # B. describe
     st.markdown("### B · `df.describe()` — Descriptive Statistics")
@@ -245,7 +245,7 @@ print(df.isnull().sum())
                              "toss_match_win","team1_score","team2_score","run_diff"]
                 if _has(matches, c)]
     if num_cols:
-        st.dataframe(matches[num_cols].describe().round(2), use_container_width=True)
+        st.dataframe(matches[num_cols].describe().round(2), width="stretch")
 
     # C. value_counts
     st.markdown("### C · `value_counts()` — Format Distribution")
@@ -253,11 +253,11 @@ print(df.isnull().sum())
     col_a, col_b = st.columns(2)
     with col_a:
         st.dataframe(matches["format"].value_counts().rename_axis("Format")
-                     .reset_index(name="Count"), use_container_width=True)
+                     .reset_index(name="Count"), width="stretch")
     with col_b:
         if _has(matches, "result"):
             st.dataframe(matches["result"].value_counts().rename_axis("Result")
-                         .reset_index(name="Count"), use_container_width=True)
+                         .reset_index(name="Count"), width="stretch")
 
     # D. loc filter
     st.markdown("### D · `df.loc[]` Boolean Filtering")
@@ -276,7 +276,7 @@ filtered = matches.loc[
         ["date","team1","team2","toss_winner","winner","venue"]
     ].head(8).copy()
     demo["date"] = demo["date"].astype(str).str[:10]
-    st.dataframe(demo.reset_index(drop=True), use_container_width=True)
+    st.dataframe(demo.reset_index(drop=True), width="stretch")
 
     # E. groupby agg
     st.markdown("### E · `groupby().agg()` — Team Performance Aggregation")
@@ -292,7 +292,7 @@ team_perf = matches.groupby("team1").agg(
         toss_wins=("toss_winner",     lambda x: (x == x.name).sum()),
         bat_first=("batting_first_team", lambda x: (x == x.name).sum()),
     ).reset_index()
-    st.dataframe(team_perf.head(10), use_container_width=True)
+    st.dataframe(team_perf.head(10), width="stretch")
 
     # F. merge
     st.markdown("### F · `pd.merge()` — Joining DataFrames")
@@ -309,7 +309,7 @@ merged = pd.merge(
             player_agg[["player","team","total_runs","bat_avg"]],
             ts_all, on="team", how="left"
         )
-        st.dataframe(merged.head(10), use_container_width=True)
+        st.dataframe(merged.head(10), width="stretch")
 
     # G. pivot_table
     st.markdown("### G · `pd.pivot_table()` — Year × Format Batting-First Win Rate")
@@ -323,7 +323,7 @@ pivot = pd.pivot_table(
         matches, values="batting_first_won",
         index="year", columns="format", aggfunc="mean"
     ).round(3)
-    st.dataframe(pivot, use_container_width=True)
+    st.dataframe(pivot, width="stretch")
     st.markdown("""
     <div class="info-box">
       Each cell = fraction of matches where the batting-first team won,
@@ -370,7 +370,7 @@ bat_first_wins = matches[
             (matches["batting_first_won"]==1)
         ][["date","team1","team2","winner","venue"]].head(10).copy()
         res["date"] = res["date"].astype(str).str[:10]
-        st.dataframe(res.reset_index(drop=True), use_container_width=True)
+        st.dataframe(res.reset_index(drop=True), width="stretch")
 
     elif idx == 1:  # Sorting
         st.markdown("### Sorting — `df.sort_values()`")
@@ -388,7 +388,7 @@ top_margins = (
                [["date","team1","team2","winner","win_by_runs"]]
                .head(10)).copy()
         res["date"] = res["date"].astype(str).str[:10]
-        st.dataframe(res.reset_index(drop=True), use_container_width=True)
+        st.dataframe(res.reset_index(drop=True), width="stretch")
 
     elif idx == 2:  # Groupby
         st.markdown("### Groupby + Aggregate")
@@ -404,7 +404,7 @@ format_trend = (
                .agg(matches=("match_id","count"),
                     bat_first_win_rate=("batting_first_won","mean"))
                .round(3).reset_index())
-        st.dataframe(res.head(15), use_container_width=True)
+        st.dataframe(res.head(15), width="stretch")
 
     elif idx == 3:  # Merge
         st.markdown("### Merge / Join")
@@ -421,7 +421,7 @@ enriched = pd.merge(
                 player_agg[["player","team","bat_avg","total_wickets"]],
                 ts_all, on="team", how="left"
             )
-            st.dataframe(enriched.head(10), use_container_width=True)
+            st.dataframe(enriched.head(10), width="stretch")
 
     elif idx == 4:  # Pivot
         st.markdown("### Pivot Table")
@@ -435,7 +435,7 @@ pivot = pd.pivot_table(
             matches, values="batting_first_won",
             index="city", columns="format", aggfunc="mean"
         ).round(2).fillna("-")
-        st.dataframe(pivot, use_container_width=True)
+        st.dataframe(pivot, width="stretch")
 
     elif idx == 5:  # Feature Engineering
         st.markdown("### Feature Engineering — New Derived Columns")
@@ -458,7 +458,7 @@ player_stats["bowl_economy"] = player_stats["bowl_runs"] / player_stats["bowl_ov
             "Type":          ["Boolean","Boolean","Rate","Threshold",
                               "Threshold","Boolean","Rate","Threshold","Threshold"],
         })
-        st.dataframe(fe, use_container_width=True)
+        st.dataframe(fe, width="stretch")
 
     elif idx == 6:  # String ops
         st.markdown("### String Operations")
@@ -469,7 +469,7 @@ ipl = matches[matches["tournament"].str.contains("IPL", na=False)]
         """)
         demo = matches[["venue","city","team1","tournament"]].head(8).copy()
         demo["city_extracted"] = demo["venue"].str.split(",").str[-1].str.strip()
-        st.dataframe(demo, use_container_width=True)
+        st.dataframe(demo, width="stretch")
 
     elif idx == 7:  # Missing values
         st.markdown("### Missing Value Handling")
@@ -485,7 +485,7 @@ df["home_goals"] = df["home_goals"].clip(0, 15)
         if null_counts.empty:
             st.success("✅ Cricket matches dataset: zero null values after preprocessing.")
         else:
-            st.dataframe(null_counts, use_container_width=True)
+            st.dataframe(null_counts, width="stretch")
         for fn, desc in [
             ("dropna()",         "Dropped rows missing team1/team2/winner"),
             ("fillna()",         "Filled city='Unknown', player_of_match='Not Recorded'"),
@@ -836,7 +836,7 @@ def _visualization_tab():
                             "Line, Bar, Scatter, Donut, Heatmap, Radar, ROC, Confusion Matrix"],
         "In This Project": ["✅ Libraries + EDA", "✅ Libraries + EDA", "✅ All 14 pages"],
     })
-    st.dataframe(lib_table, use_container_width=True, hide_index=True)
+    st.dataframe(lib_table, width="stretch", hide_index=True)
 
     st.markdown("### Chart Types Used")
     for icon_name, desc in [

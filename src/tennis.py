@@ -98,16 +98,16 @@ def _player_tab():
             fig = grouped_bar(yr, x="year", y_cols=["titles","finals"],
                               labels=["Titles","Finals"],
                               title="Titles & Finals per Year", height=320)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         with col_b:
             fig = line_chart(yr, x="year", y="win_pct",
                              title="Win % Trend", height=320)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
         fig = grouped_bar(yr, x="year", y_cols=["wins","matches"],
                           labels=["Wins","Matches Played"],
                           title="Matches Played vs Won per Year", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # Grand Slam breakdown
     st.markdown('<p class="section-header">Grand Slam Performance</p>', unsafe_allow_html=True)
@@ -126,7 +126,7 @@ def _player_tab():
                               y_cols=["titles","finals","semis"],
                               labels=["Titles","Finals","Semis"],
                               title="Slam Performance Breakdown", height=340)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
         with col_d:
             slam_titles = slam_data.groupby("tournament")["is_winner"].sum().reset_index()
@@ -134,7 +134,7 @@ def _player_tab():
             if slam_titles["Titles"].sum() > 0:
                 fig = donut_chart(slam_titles["Slam"], slam_titles["Titles"],
                                   title="Grand Slam Titles Distribution")
-                st.plotly_chart(fig, use_container_width=True)
+                st.plotly_chart(fig, width="stretch")
             else:
                 st.info("No Grand Slam titles yet.")
 
@@ -152,13 +152,13 @@ def _player_tab():
     fig = grouped_bar(surf_perf, x="surface", y_cols=["titles","tournaments"],
                       labels=["Titles","Tournaments"],
                       title="Titles & Appearances by Surface", height=320)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     col_e, col_f = st.columns(2)
     with col_e:
         fig = bar_chart(surf_perf, x="surface", y="win_pct",
                         title="Win % by Surface", height=280)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # Tournament record table
     with st.expander("📋 Full Tournament Record"):
@@ -172,7 +172,7 @@ def _player_tab():
         ).reset_index().sort_values("titles", ascending=False)
         tourn_rec["win_pct"] = np.where(tourn_rec["matches"]>0,
                                          (tourn_rec["wins"]/tourn_rec["matches"]*100).round(1),0)
-        st.dataframe(tourn_rec.reset_index(drop=True), use_container_width=True)
+        st.dataframe(tourn_rec.reset_index(drop=True), width="stretch")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -193,11 +193,11 @@ def _slam_tab():
         fig = bar_chart(slam_totals, x="slam_titles", y="player",
                         title="All-time Grand Slam Titles",
                         orientation="h", height=420)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     with col_b:
         fig = donut_chart(slam_totals["player"], slam_totals["slam_titles"],
                           title="Slam Title Distribution")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # Per-slam breakdown
     st.markdown('<p class="section-header">Titles per Grand Slam</p>',
@@ -209,7 +209,7 @@ def _slam_tab():
         fig = bar_chart(slam_sub, x="titles", y="player",
                         title=f"{slam_sel} — Most Titles",
                         orientation="h", height=360)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # Year-wise slam winners
     st.markdown('<p class="section-header">Slam Winners Over the Years</p>',
@@ -222,7 +222,7 @@ def _slam_tab():
         # Pivot: years × slams → winner
         pivot = winners_yr.pivot(index="year", columns="tournament",
                                   values="player").fillna("—").reset_index()
-        st.dataframe(pivot, use_container_width=True)
+        st.dataframe(pivot, width="stretch")
 
     # ATP vs WTA slam titles
     st.markdown('<p class="section-header">ATP vs WTA — Slam Titles by Country</p>',
@@ -247,7 +247,7 @@ def _slam_tab():
                       y_cols=["ATP Slam Titles","WTA Slam Titles"],
                       labels=["ATP","WTA"],
                       title="Grand Slam Titles by Country (ATP+WTA)", height=380)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -298,7 +298,7 @@ def _tournament_tab():
         fig = bar_chart(top_titles, x="Titles", y="Player",
                         title=f"Most Titles at {sel_tourn}",
                         orientation="h", height=360)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_b:
         st.markdown('<p class="section-header">Best Win Rate</p>', unsafe_allow_html=True)
@@ -312,7 +312,7 @@ def _tournament_tab():
         fig = bar_chart(top_wr, x="win_pct", y="player",
                         title=f"Best Win % at {sel_tourn} (min 3 matches)",
                         orientation="h", height=360)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # Year-wise participation
     st.markdown('<p class="section-header">Participation Over the Years</p>',
@@ -325,7 +325,7 @@ def _tournament_tab():
     fig = grouped_bar(yr_part, x="year", y_cols=["players","matches"],
                       labels=["Players","Matches"],
                       title=f"{sel_tourn} — Participation per Year", height=320)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # Round distribution
     st.markdown('<p class="section-header">Round Reached Distribution</p>',
@@ -337,7 +337,7 @@ def _tournament_tab():
     rr = rr.sort_values("Round")
     fig = bar_chart(rr, x="Round", y="Count",
                     title="Player Exit Round Distribution", height=300)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 
 # ─────────────────────────────────────────────────────────────────────────────
@@ -426,7 +426,7 @@ def _compare_tab():
            n(s2["aces"],mx_a),n(s2["finals"],mx_f)]
 
     fig = radar_chart(cats_r,[rv1,rv2],[p1,p2],title="Player Radar Comparison")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # Year-wise title comparison
     yp1 = year_stats[year_stats["player"]==p1][["year","titles"]].rename(columns={"titles":p1})
@@ -446,4 +446,4 @@ def _compare_tab():
                             title=dict(text="Titles per Year Comparison",
                                        font=dict(color="#FFF",size=14)))
         fig2.update_xaxes(gridcolor="#2A2E3E"); fig2.update_yaxes(gridcolor="#2A2E3E")
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch")

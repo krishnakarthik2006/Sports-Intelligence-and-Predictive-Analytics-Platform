@@ -41,7 +41,7 @@ def show():
         cat_counts.columns = ["Category","Records"]
         fig = donut_chart(cat_counts["Category"], cat_counts["Records"],
                           title="Distribution by Event Category")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_b:
         st.markdown('<p class="section-header">Records by Country</p>',
@@ -50,7 +50,7 @@ def show():
         cty = cty.sort_values("titles", ascending=False)
         fig = bar_chart(cty, x="country", y="titles",
                         title="Total Titles by Country", height=350)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Medals breakdown by country ────────────────────────────────────────────
     st.markdown('<p class="section-header">Medal Tally by Country</p>',
@@ -66,8 +66,8 @@ def show():
                       y_cols=["Gold","Silver","Bronze"],
                       labels=["Gold","Silver","Bronze"],
                       title="Medal Tally by Country", height=380)
-    st.plotly_chart(fig, use_container_width=True)
-    st.dataframe(medals_by_country, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
+    st.dataframe(medals_by_country, width="stretch")
 
     # ── Category filter ────────────────────────────────────────────────────────
     st.markdown('<p class="section-header">Category Analytics</p>',
@@ -85,14 +85,14 @@ def show():
         fig = bar_chart(top_titles, x="titles", y="player",
                         title=f"{cat_sel} — Top Players by Titles",
                         orientation="h", height=350)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_d:
         top_medals = cat_players.nlargest(10, "medals")[["player","medals","golds","silvers","bronzes"]]
         fig = bar_chart(top_medals, x="medals", y="player",
                         title=f"{cat_sel} — Top Players by Medals",
                         orientation="h", height=350)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Year-wise category performance ────────────────────────────────────────
     st.markdown('<p class="section-header">Year-wise Titles in this Category</p>',
@@ -107,7 +107,7 @@ def show():
                           y_cols=["titles","medals"],
                           labels=["Titles","Medals"],
                           title=f"{cat_sel} — Titles & Medals per Year", height=340)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Tournament prestige breakdown ─────────────────────────────────────────
     st.markdown('<p class="section-header">Tournament Participation by Prestige Level</p>',
@@ -124,7 +124,7 @@ def show():
     pres_counts.columns = ["Tier","Records"]
     fig = donut_chart(pres_counts["Tier"], pres_counts["Records"],
                       title="Tournament Tier Distribution")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Top tournaments by entries ─────────────────────────────────────────────
     st.markdown('<p class="section-header">Most Contested Tournaments</p>',
@@ -136,4 +136,4 @@ def show():
     fig = bar_chart(top_t, x="entries", y="tournament",
                     title="Player-Tournament Entries (Top 15)",
                     orientation="h", height=420)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")

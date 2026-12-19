@@ -128,7 +128,7 @@ def show():
     )
     fig.update_xaxes(gridcolor="#2A2E3E")
     fig.update_yaxes(gridcolor="#2A2E3E")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Radar chart ────────────────────────────────────────────────────────────
     st.markdown('<p class="section-header">Radar — Normalised Comparison</p>',
@@ -150,7 +150,7 @@ def show():
 
     fig = radar_chart(cats_r, [rv1,rv2], [p1,p2],
                       title="Player Radar Comparison")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Year-wise title trend ──────────────────────────────────────────────────
     st.markdown('<p class="section-header">Year-wise Titles Comparison</p>',
@@ -175,4 +175,4 @@ def show():
         )
         fig2.update_xaxes(gridcolor="#2A2E3E")
         fig2.update_yaxes(gridcolor="#2A2E3E")
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch")

@@ -164,7 +164,7 @@ def show():
     )
     fig.update_xaxes(gridcolor="#2A2E3E")
     fig.update_yaxes(gridcolor="#2A2E3E")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Confusion matrices ────────────────────────────────────────────────────
     st.markdown('<p class="section-header">Confusion Matrices</p>',
@@ -175,13 +175,13 @@ def show():
         cm_lr = np.array(lr["confusion_matrix"])
         fig = confusion_matrix_fig(cm_lr, ["Team2 Wins","Team1 Wins"],
                                    title="Logistic Regression — Confusion Matrix")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_b:
         cm_rf = np.array(rf["confusion_matrix"])
         fig = confusion_matrix_fig(cm_rf, ["Team2 Wins","Team1 Wins"],
                                    title="Random Forest — Confusion Matrix")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── ROC Curves ────────────────────────────────────────────────────────────
     st.markdown('<p class="section-header">ROC Curves</p>',
@@ -201,7 +201,7 @@ def show():
     }
     fig = roc_curve_fig(fpr_dict, tpr_dict, auc_dict,
                         title="ROC Curve — Both Models")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Feature Importance ────────────────────────────────────────────────────
     st.markdown('<p class="section-header">Feature Importance</p>',
@@ -218,7 +218,7 @@ def show():
         fig = bar_chart(lr_imp_df, x="Importance", y="Feature",
                         title="LR — Coefficient Magnitudes (Feature Importance)",
                         orientation="h", height=380)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_d:
         rf_imp_df = pd.DataFrame({
@@ -228,7 +228,7 @@ def show():
         fig = bar_chart(rf_imp_df, x="Importance", y="Feature",
                         title="RF — Feature Importances (Gini)",
                         orientation="h", height=380)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Cross-validation scores ────────────────────────────────────────────────
     st.markdown('<p class="section-header">Cross-Validation Summary</p>',
@@ -258,7 +258,7 @@ def show():
                    font=dict(color="#FFF",size=14)),
     )
     fig.update_yaxes(gridcolor="#2A2E3E")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Model interpretation ───────────────────────────────────────────────────
     st.markdown('<p class="section-header">Model Analysis & Interpretation</p>',

@@ -49,7 +49,7 @@ def _cricket_eda():
     all_fmt_teams = team_stats[team_stats["format"]=="ALL"].sort_values("win_pct",ascending=False)
     fig = bar_chart(all_fmt_teams, x="team", y="win_pct",
                     title="Team Win % (All Formats)", height=360)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
     st.markdown("""
     <div class="info-box">
       <strong>Finding:</strong> Gujarat Titans and Chennai Super Kings show the highest overall
@@ -82,13 +82,13 @@ def _cricket_eda():
                           title=dict(text="IPL Scoring Trends Over Seasons",
                                      font=dict(color="#FFF",size=14)))
         fig.update_xaxes(gridcolor="#2A2E3E"); fig.update_yaxes(gridcolor="#2A2E3E")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     else:
         # Use matches per year as proxy when score data not available
         yr_matches = ipl.groupby("year").size().reset_index(name="matches")
         fig = bar_chart(yr_matches, x="year", y="matches",
                         title="IPL Matches Played per Season", height=360)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
         st.info("Score data not available in the current dataset — showing match count per season instead.")
 
     st.markdown("""
@@ -107,7 +107,7 @@ def _cricket_eda():
     toss_effect["toss_win_pct"] = (toss_effect["toss_win_match"]*100).round(1)
     fig = bar_chart(toss_effect, x="format", y="toss_win_pct",
                     title="% of Matches Won by Toss Winner (by Format)", height=320)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     col_a, col_b = st.columns(2)
     with col_a:
@@ -115,13 +115,13 @@ def _cricket_eda():
         toss_dec.columns=["Decision","Count"]
         fig = donut_chart(toss_dec["Decision"], toss_dec["Count"],
                           title="Toss Decision Distribution")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     with col_b:
         bat1_won = matches.groupby("format")["batting_first_won"].mean().reset_index()
         bat1_won["bat_first_win_pct"] = (bat1_won["batting_first_won"]*100).round(1)
         fig = bar_chart(bat1_won, x="format", y="bat_first_win_pct",
                         title="Batting First Win % by Format", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     st.markdown("""
     <div class="info-box">
@@ -151,7 +151,7 @@ def _cricket_eda():
         fig.update_layout(height=320, paper_bgcolor="#0E1117", plot_bgcolor="#0E1117",
                           font=dict(color="#E0E0E0"), margin=dict(l=40,r=20,t=40,b=40))
         fig.update_xaxes(gridcolor="#2A2E3E"); fig.update_yaxes(gridcolor="#2A2E3E")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     else:
         st.info("Match margin data not available in the current dataset.")
 
@@ -171,7 +171,7 @@ def _cricket_eda():
         fig.add_annotation(x=row["total_runs"], y=row["bat_avg"],
                            text=row["player"].split()[0], showarrow=False,
                            font=dict(color="#aaa",size=10), yshift=10)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # Q6: Venue comparison
     st.markdown("### Q6 — Which venues tend to favour batters vs bowlers?")
@@ -190,14 +190,14 @@ def _cricket_eda():
         fig.add_trace(go.Scatter(x=[0, max_val], y=[0, max_val],
                                  mode="lines", name="Equal Scoring",
                                  line=dict(color="#555", dash="dash")))
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     else:
         # Fallback: bat-first win % by venue
         fig = bar_chart(venues.sort_values("bat_first_win_pct", ascending=False).head(15),
                         x="bat_first_win_pct", y="venue",
                         title="Batting-First Win % by Venue (top 15)",
                         orientation="h", height=420)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
         st.info("Innings score data not available — showing bat-first win % instead.")
     st.markdown("""
     <div class="info-box">
@@ -216,7 +216,7 @@ def _cricket_eda():
         corr_df = matches[corr_cols].corr().round(2)
         fig = heatmap(corr_df, title="Correlation Matrix — Match Variables",
                       height=420, colorscale="RdBu")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
     else:
         st.info("Not enough numeric columns for a correlation heatmap with the current dataset.")
     st.markdown("""
@@ -236,7 +236,7 @@ def _cricket_eda():
     monthly = monthly.sort_values("month_name")
     fig = bar_chart(monthly, x="month_name", y="matches",
                     title="Match Distribution by Month", height=320)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 
 def _badminton_eda():
@@ -250,7 +250,7 @@ def _badminton_eda():
     top_titles = player_df.nlargest(15, "titles").sort_values("titles")
     fig = bar_chart(top_titles, x="titles", y="player",
                     title="Top 15 Players by Titles", orientation="h", height=420)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # Q2: Country dominance
     st.markdown("### Q2 — Which countries dominate badminton?")
@@ -266,7 +266,7 @@ def _badminton_eda():
                       y_cols=["Gold","Silver","Bronze"],
                       labels=["Gold","Silver","Bronze"],
                       title="Medal Tally by Country", height=380)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
     st.markdown("""
     <div class="info-box">
       <strong>Finding:</strong> China and Denmark lead the overall medal tally.
@@ -282,14 +282,14 @@ def _badminton_eda():
     fig.update_layout(height=320, paper_bgcolor="#0E1117", plot_bgcolor="#0E1117",
                       font=dict(color="#E0E0E0"), margin=dict(l=40,r=20,t=40,b=40))
     fig.update_xaxes(gridcolor="#2A2E3E"); fig.update_yaxes(gridcolor="#2A2E3E")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # Q4: Titles vs medals scatter
     st.markdown("### Q4 — Relationship between titles and total medals?")
     fig = scatter_chart(player_df, x="titles", y="medals",
                         color="country", hover_name="player",
                         title="Titles vs Total Medals", height=400)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # Q5: Year-wise global title distribution
     st.markdown("### Q5 — How have titles been distributed over the years?")
@@ -302,7 +302,7 @@ def _badminton_eda():
     fig.update_layout(height=380, paper_bgcolor="#0E1117", plot_bgcolor="#0E1117",
                       font=dict(color="#E0E0E0"), margin=dict(l=40,r=20,t=40,b=40))
     fig.update_xaxes(gridcolor="#2A2E3E"); fig.update_yaxes(gridcolor="#2A2E3E")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # Q6: Category win rate comparison
     st.markdown("### Q6 — Which event category has the most competitive win rates?")
@@ -312,7 +312,7 @@ def _badminton_eda():
                       y_cols=["Mean Win %","Std Dev"],
                       labels=["Mean Win %","Std Dev"],
                       title="Win Rate by Category — Mean & Variability", height=340)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # Q7: Prestige vs win rate
     st.markdown("### Q7 — Do players perform differently across tournament tiers?")
@@ -320,7 +320,7 @@ def _badminton_eda():
     prestige_perf.columns=["Prestige","Avg Win Rate","Entries"]
     fig = bar_chart(prestige_perf, x="Prestige", y="Avg Win Rate",
                     title="Average Win Rate by Tournament Prestige Tier", height=320)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 
 def _statistical_insights():
@@ -337,7 +337,7 @@ def _statistical_insights():
     avail_num = [c for c in possible_num
                  if c in matches.columns and matches[c].notna().any()]
     if avail_num:
-        st.dataframe(matches[avail_num].describe().round(2), use_container_width=True)
+        st.dataframe(matches[avail_num].describe().round(2), width="stretch")
     else:
         st.info("No numeric score columns available in the current processed dataset.")
 
@@ -354,7 +354,7 @@ def _statistical_insights():
             fig.update_layout(height=360, paper_bgcolor="#0E1117", plot_bgcolor="#0E1117",
                               font=dict(color="#E0E0E0"), margin=dict(l=40,r=20,t=40,b=40))
             fig.update_xaxes(gridcolor="#2A2E3E"); fig.update_yaxes(gridcolor="#2A2E3E")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         else:
             st.info("Score distribution not available — score columns absent in dataset.")
 
@@ -370,7 +370,7 @@ def _statistical_insights():
             fig.update_layout(height=360, paper_bgcolor="#0E1117", plot_bgcolor="#0E1117",
                               font=dict(color="#E0E0E0"), margin=dict(l=40,r=20,t=40,b=40))
             fig.update_xaxes(gridcolor="#2A2E3E"); fig.update_yaxes(gridcolor="#2A2E3E")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         else:
             # Show match wins per year instead
             yr_wins = matches.groupby("year").apply(
@@ -379,12 +379,12 @@ def _statistical_insights():
             ).reset_index(name="bat_first_win_pct")
             fig = bar_chart(yr_wins, x="year", y="bat_first_win_pct",
                             title="Batting-First Win % per Year", height=360)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
     st.markdown("### Badminton — Descriptive Statistics")
     numeric_bad = player_df[["titles","medals","golds","silvers","bronzes",
                               "career_win_pct","total_matches","finals_reached"]].describe().round(2)
-    st.dataframe(numeric_bad, use_container_width=True)
+    st.dataframe(numeric_bad, width="stretch")
 
     st.markdown("### Key Analytical Conclusions")
     conclusions = [

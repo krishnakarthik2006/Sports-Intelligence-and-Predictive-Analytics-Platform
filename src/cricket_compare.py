@@ -162,7 +162,7 @@ def _compare_players():
     )
     fig.update_xaxes(gridcolor="#2A2E3E")
     fig.update_yaxes(gridcolor="#2A2E3E")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     # ── Radar chart ───────────────────────────────────────────────────────────
     def normalise(v, max_v):
@@ -184,7 +184,7 @@ def _compare_players():
 
     fig = radar_chart(radar_cats, [rv1, rv2], [p1, p2],
                       title="Normalised Radar Comparison")
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
 
 def _compare_teams():
@@ -285,7 +285,7 @@ def _compare_teams():
             from utils.chart_helpers import donut_chart
             fig = donut_chart([t1, t2], [h1_wins, h2_wins],
                               title=f"H2H Results ({len(h2h)} matches)")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         with col_y:
             yr_h2h = h2h.groupby(["year","winner"]).size().reset_index(name="wins")
             import plotly.express as px
@@ -300,4 +300,4 @@ def _compare_teams():
             )
             fig2.update_xaxes(gridcolor="#2A2E3E")
             fig2.update_yaxes(gridcolor="#2A2E3E")
-            st.plotly_chart(fig2, use_container_width=True)
+            st.plotly_chart(fig2, width="stretch")

@@ -74,7 +74,7 @@ def show():
         if sum(medal_vals) > 0:
             fig = donut_chart(["Gold","Silver","Bronze"], medal_vals,
                               title=f"{player} — Medal Breakdown")
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         else:
             st.info("No medals recorded for this player.")
 
@@ -90,7 +90,7 @@ def show():
         rr_counts = rr_counts.sort_values("Round")
         fig = bar_chart(rr_counts, x="Round", y="Count",
                         title=f"{player} — Best Round Achieved", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Year-wise performance ─────────────────────────────────────────────────
     st.markdown('<p class="section-header">Year-wise Performance</p>',
@@ -104,17 +104,17 @@ def show():
                               y_cols=["golds","silvers","bronzes"],
                               labels=["Gold","Silver","Bronze"],
                               title="Medals per Year", height=320)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
         with col_d:
             fig = line_chart(yr_p, x="year", y="win_pct",
                              title="Win % Trend", height=320)
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
         fig = grouped_bar(yr_p, x="year",
                           y_cols=["titles","tournaments"],
                           labels=["Titles","Tournaments"],
                           title="Titles vs Tournaments Entered per Year", height=320)
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Tournament performance ────────────────────────────────────────────────
     st.markdown('<p class="section-header">Performance by Tournament</p>',
@@ -132,10 +132,10 @@ def show():
     fig = bar_chart(tourn_p.head(15), x="titles", y="tournament",
                     title=f"{player} — Titles per Tournament",
                     orientation="h", height=400)
-    st.plotly_chart(fig, use_container_width=True)
+    st.plotly_chart(fig, width="stretch")
 
     with st.expander("📋 Full Tournament Record"):
-        st.dataframe(tourn_p.reset_index(drop=True), use_container_width=True)
+        st.dataframe(tourn_p.reset_index(drop=True), width="stretch")
 
     # ── Recent form (last 10 entries) ─────────────────────────────────────────
     st.markdown('<p class="section-header">Recent Form – Last 10 Entries</p>',
@@ -146,5 +146,5 @@ def show():
                         "result","match_wins","match_losses","is_medal"]
         st.dataframe(
             recent[[c for c in display_cols if c in recent.columns]].reset_index(drop=True),
-            use_container_width=True
+            width="stretch"
         )

@@ -137,7 +137,7 @@ def show():
             labels.append("No Result / Draw")
             values.append(draws)
         fig = donut_chart(labels, values, title=f"{team} — Result Split")
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     with col_b:
         st.markdown('<p class="section-header">Toss vs Match Win</p>',
@@ -147,7 +147,7 @@ def show():
             [toss_won_match, max(0, toss_lost_match)],
             title="Match Outcome After Winning Toss"
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
     # ── Batting first vs chasing ──────────────────────────────────────────────
     if "batting_first_team" in matches.columns:
@@ -165,7 +165,7 @@ def show():
                 [bf_wins, max(0, len(bf_matches) - bf_wins)],
                 title="When Batting First"
             )
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
         with col_d:
             st.markdown('<p class="section-header">Chasing Results</p>',
@@ -175,7 +175,7 @@ def show():
                 [ch_wins, max(0, len(ch_matches) - ch_wins)],
                 title="When Chasing"
             )
-            st.plotly_chart(fig, use_container_width=True)
+            st.plotly_chart(fig, width="stretch")
 
     # ── Year-wise performance ─────────────────────────────────────────────────
     st.markdown('<p class="section-header">Year-wise Performance</p>',
@@ -190,11 +190,11 @@ def show():
             title=f"{team} — Wins & Losses per Year",
             height=370,
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
         fig2 = line_chart(ty, x="year", y="win_pct",
                           title=f"{team} — Win % Trend Over Years", height=320)
-        st.plotly_chart(fig2, use_container_width=True)
+        st.plotly_chart(fig2, width="stretch")
 
     # ── Last 10 matches ───────────────────────────────────────────────────────
     st.markdown('<p class="section-header">Last 10 Matches</p>',
@@ -220,7 +220,7 @@ def show():
             recent_df["label"].tolist(),
             title=f"{team} — Last 10 Match Results",
         )
-        st.plotly_chart(fig, use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
 
         # If score columns exist, show run chart
         if has_scores:
@@ -232,7 +232,7 @@ def show():
                 recent_df.sort_values("date"), x="label", y="score",
                 title=f"{team} — Runs Scored in Last 10 Matches", height=320,
             )
-            st.plotly_chart(fig2, use_container_width=True)
+            st.plotly_chart(fig2, width="stretch")
         else:
             # Show win margin as proxy
             if "win_by_runs" in recent_df.columns:
@@ -247,7 +247,7 @@ def show():
                     recent_df.sort_values("date"), x="label", y="margin_display",
                     title=f"{team} — Win Margin in Last 10 Matches", height=320,
                 )
-                st.plotly_chart(fig2, use_container_width=True)
+                st.plotly_chart(fig2, width="stretch")
 
         # Table — only show columns that actually exist
         display_cols = ["date", "opponent", "format", "venue",
@@ -256,7 +256,7 @@ def show():
         disp_cols = [c for c in display_cols if c in recent_df.columns]
         disp = recent_df[disp_cols].copy()
         disp["date"] = disp["date"].astype(str).str[:10]
-        st.dataframe(disp.reset_index(drop=True), use_container_width=True)
+        st.dataframe(disp.reset_index(drop=True), width="stretch")
 
     # ── Head-to-head summary ──────────────────────────────────────────────────
     st.markdown('<p class="section-header">Head-to-Head vs All Opponents</p>',
@@ -287,5 +287,5 @@ def show():
             h2h_df, x="Opponent", y="Win %",
             title=f"{team} Win % vs Each Opponent", height=360
         )
-        st.plotly_chart(fig, use_container_width=True)
-        st.dataframe(h2h_df.reset_index(drop=True), use_container_width=True)
+        st.plotly_chart(fig, width="stretch")
+        st.dataframe(h2h_df.reset_index(drop=True), width="stretch")
